@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { siteConfig } from "@/lib/site-config";
-import LogoImage from "../asset/trans1.png";
+import LogoImage from "../asset/logo_christmas.png";
 interface LogoProps {
   onDark?: boolean;
 }
